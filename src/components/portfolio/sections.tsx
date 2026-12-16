@@ -157,7 +157,9 @@ export function About() {
           <div className="group relative mb-8 aspect-[4/5] w-full max-w-xs overflow-hidden rounded-2xl border border-border bg-card" data-cursor>
             <img
               src="/tseday-teka.jpg"
-              alt={profile.name}
+              alt="Tseday Teka — Full-Stack Developer & Creative Designer"
+              loading="lazy"
+              decoding="async"
               className="size-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
             />
             <div
@@ -215,14 +217,14 @@ function UIUXCase({ w, i, onOpen }: { w: Work; i: number; onOpen: () => void }) 
       <button onClick={onOpen} className="group block w-full text-left" aria-label={`Open ${w.title}`}>
         <motion.div layoutId={`case-${i}`} className={`relative aspect-[4/3] overflow-hidden rounded-2xl border border-border ${w.coverFit === "contain" ? "bg-white" : "bg-card"}`}>
           <div className="absolute inset-0 transition-transform duration-[1.2s] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-105">
-            {w.cover ? <img src={w.cover} alt={w.title} className={`size-full ${w.coverFit === "contain" ? "object-contain" : "object-cover"} ${w.coverAlign === "top" ? "object-top" : ""}`} /> : <MockScreen hue={w.hue} variant={i} />}
+            {w.cover ? <img src={w.cover} alt={w.title} loading="lazy" decoding="async" className={`size-full ${w.coverFit === "contain" ? "object-contain" : "object-cover"} ${w.coverAlign === "top" ? "object-top" : ""}`} /> : <MockScreen hue={w.hue} variant={i} />}
           </div>
           <div className="absolute right-4 top-4 grid size-12 scale-0 place-items-center rounded-full bg-primary text-primary-foreground transition-transform duration-500 group-hover:scale-100"><ArrowUpRight className="size-5" /></div>
         </motion.div>
         <div className="mt-5 flex items-start justify-between gap-4">
           <div className="min-w-0">
             <p className="text-xs uppercase tracking-[0.2em] text-highlight">{w.category}</p>
-            <h4 className="mt-1 font-display text-2xl font-semibold md:text-3xl">{w.title}</h4>
+            <h3 className="mt-1 font-display text-2xl font-semibold md:text-3xl">{w.title}</h3>
           </div>
           <span className="shrink-0 text-sm text-muted-foreground">{w.year}</span>
         </div>
@@ -487,7 +489,7 @@ function WebDev() {
             <span className="font-display text-sm text-muted-foreground">/0{i + 1}</span>
             <div className="min-w-0">
               <p className="text-xs uppercase tracking-[0.2em] text-highlight">{p.type}</p>
-              <h4 className="mt-1 font-display text-3xl font-bold transition-transform duration-500 group-hover:translate-x-3 md:text-5xl">{p.title}</h4>
+              <h3 className="mt-1 font-display text-3xl font-bold transition-transform duration-500 group-hover:translate-x-3 md:text-5xl">{p.title}</h3>
               <p className="mt-3 max-w-lg text-muted-foreground">{p.description}</p>
               <div className="mt-4 flex flex-wrap gap-2">{p.stack.map((s) => <span key={s} className="rounded-full bg-secondary px-3 py-1 text-xs">{s}</span>)}</div>
               <div className="mt-5 flex gap-5 text-sm">
@@ -568,6 +570,7 @@ export function Skills() {
   return (
     <section id="skills" data-section="Skills" className="px-5 py-28 md:px-12 md:py-40">
       <SectionLabel n="04">Skills</SectionLabel>
+      <h2 className="sr-only">Technical Skills &amp; Tools</h2>
       <div className="grid gap-14 md:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)]">
         <ul className="space-y-1">
           {skills.map((s, i) => (
@@ -604,6 +607,7 @@ export function Education() {
   return (
     <section className="px-5 pb-28 md:px-12">
       <SectionLabel n="05">Education</SectionLabel>
+      <h2 className="sr-only">Education</h2>
       <Reveal>
         <div className="grid gap-6 border-y border-border py-10 md:grid-cols-[1fr_2fr_auto] md:items-center">
           <span className="text-muted-foreground">2022 — 2025</span>

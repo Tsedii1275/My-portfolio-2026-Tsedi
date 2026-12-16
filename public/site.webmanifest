@@ -1,0 +1,21 @@
+{
+  "name": "Tseday Teka — Full-Stack Developer & Creative Designer",
+  "short_name": "Tseday Teka",
+  "description": "Portfolio of Tseday Teka: Full-Stack Development, UI/UX Design, Graphic Design, and Process Automation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#161a16",
+  "theme_color": "#223c23",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "16x16 32x32 48x48 256x256",
+      "type": "image/x-icon"
+    }
+  ]
+}
