@@ -2,7 +2,9 @@ import { render, screen, fireEvent, cleanup, act } from "@testing-library/react"
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { Companion } from "@/components/portfolio/fx";
-import { About, Contact, Hero, Nav, Works } from "@/components/portfolio/sections";
+import { skills } from "@/components/portfolio/data";
+import { SkillIcon } from "@/components/portfolio/skill-icons";
+import { About, Contact, Hero, Nav, Skills, Works } from "@/components/portfolio/sections";
 
 class MockIntersectionObserver {
   observe = vi.fn();
@@ -230,6 +232,26 @@ describe("Works", () => {
     const repoLinks = screen.getAllByRole("link", { name: /repository/i });
     expect(repoLinks).toHaveLength(1);
     expect(repoLinks[0]).toHaveAttribute("href", "https://github.com/Tsedii1275/Jebena-Buna");
+  });
+});
+
+describe("Skills", () => {
+  it("renders tool logos beside every skill across all skill groups", async () => {
+    render(<Skills />);
+
+    const reactSkill = screen.getByText("React.js").closest("span")?.parentElement;
+    expect(reactSkill?.querySelector("svg")).not.toBeNull();
+
+    fireEvent.click(screen.getByRole("button", { name: /ui\/ux & design/i }));
+    const figmaText = await screen.findByText("Figma", {}, { timeout: 2000 });
+    expect(figmaText.closest("span")?.parentElement?.querySelector("svg")).not.toBeNull();
+
+    for (const group of skills) {
+      for (const item of group.items) {
+        const { container } = render(<SkillIcon name={item} />);
+        expect(container.querySelector("svg")).not.toBeNull();
+      }
+    }
   });
 });
 

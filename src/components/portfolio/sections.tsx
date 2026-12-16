@@ -2,6 +2,7 @@ import { motion, useScroll, useTransform, useMotionValue, useSpring, AnimatePres
 import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, ArrowDown, Download, Github, ExternalLink, X, Mail, Phone, Plus, Send, CheckCircle2, AlertCircle } from "lucide-react";
 import { Reveal, SplitText, Magnetic, ThemeToggle } from "./fx";
+import { SkillIcon } from "./skill-icons";
 import { profile, nav, uiux, graphic, webdev, experience, skills, type GraphicWork, type Work, type WorkGalleryItem } from "./data";
 
 const ease = [0.16, 1, 0.3, 1] as const;
@@ -591,7 +592,10 @@ export function Skills() {
                 {skills[active]!.items.map((it, j) => (
                   <motion.span key={it} initial={{ opacity: 0, y: 20, scale: 0.9 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: -10 }}
                     transition={{ delay: j * 0.05, duration: 0.5, ease }} whileHover={{ scale: 1.08, rotate: j % 2 ? 2 : -2 }}
-                    className="rounded-full border border-border bg-background px-5 py-2.5 text-base transition-colors hover:border-primary hover:text-highlight md:text-lg">{it}</motion.span>
+                    className="inline-flex items-center gap-2.5 rounded-full border border-border bg-background px-5 py-2.5 text-base transition-colors hover:border-primary hover:text-highlight md:text-lg">
+                    <SkillIcon name={it} />
+                    <span>{it}</span>
+                  </motion.span>
                 ))}
               </div>
             </motion.div>
