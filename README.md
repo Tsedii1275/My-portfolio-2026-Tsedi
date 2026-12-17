@@ -67,6 +67,8 @@ The portfolio follows a sophisticated dark visual direction.
 
 - Responsive websites and web applications (React, Next.js, TypeScript, Tailwind CSS).
 - UI/UX design, wireframing, and interactive prototypes.
+- Workflow automation and CRM integrations with Zapier and HubSpot.
+- AI model training, prompt evaluation, and response quality refinement.
 - Brand identity systems, visual guidelines, and marketing graphics.
 
 **BM Technology** — UI/UX Designer

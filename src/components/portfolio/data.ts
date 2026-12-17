@@ -323,7 +323,7 @@ export const webdev: WebDevWork[] = [
 
 export const experience = [
   { company: "Dashen Bank", period: "2026 — Present", role: "Process Automation / Enterprise Architecture", points: ["Business process analysis", "BPMN 2.0 process mapping", "Complaint Management System workflow automation using Flowable", "Workflow requirements and process improvement"] },
-  { company: "Freelance", period: "2023 — Present", role: "Full-Stack Developer & Creative Designer", points: ["Responsive websites and web applications using React, Next.js, TypeScript, and Tailwind CSS", "UI/UX design, wireframing, and interactive prototypes", "Brand identity systems, visual guidelines, and marketing graphics", "End-to-end client delivery from concept to deployment"] },
+  { company: "Freelance", period: "2023 — Present", role: "Full-Stack Developer & Creative Designer", points: ["Responsive websites and web applications using React, Next.js, TypeScript, and Tailwind CSS", "UI/UX design, wireframing, and interactive prototypes", "Workflow automation and CRM integrations using Zapier and HubSpot", "AI model training, prompt evaluation, and response quality refinement", "Brand identity systems, visual guidelines, and marketing graphics"] },
   { company: "BM Technology", period: "2024 — 2025", role: "UI/UX Designer", points: ["Financial platform redesign", "Figma component libraries and design systems", "ERP interfaces for finance, HR, inventory and project tracking"] },
   { company: "Y-Tech", period: "2023 — 2024", role: "UI/UX Designer & Graphic Designer", points: ["Marketing websites", "Presentation materials", "Digital interface design"] },
   { company: "RDX Company", period: "Earlier", role: "UI/UX Designer", points: ["Legacy web portal modernization", "Reusable Figma design systems", "Interface design and prototyping"] },
@@ -333,6 +333,6 @@ export const skills = [
   { group: "Frontend", items: ["React.js", "JavaScript", "HTML", "CSS", "jQuery", "Tailwind CSS", "shadcn/ui"] },
   { group: "Backend", items: ["Java", "Spring Boot", "REST API Integration", "MySQL"] },
   { group: "UI/UX & Design", items: ["Figma", "Sketch", "Canva", "Framer", "InVision", "Wireframing", "Prototyping", "Interaction Design"] },
-  { group: "Automation & Workflow", items: ["BPMN 2.0", "Flowable", "Process Mapping", "Workflow Design", "Requirements Documentation"] },
-  { group: "Testing & Other", items: ["Jest", "Google Analytics", "Process Improvement"] },
+  { group: "Automation & Workflow", items: ["Zapier", "HubSpot", "BPMN 2.0", "Flowable", "Process Mapping", "Workflow Design", "Requirements Documentation"] },
+  { group: "Testing & Other", items: ["AI Model Training", "Jest", "Google Analytics", "Process Improvement"] },
 ];

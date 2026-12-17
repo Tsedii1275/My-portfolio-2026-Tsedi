@@ -5,6 +5,7 @@ import {
   LayoutTemplate,
   MousePointerClick,
   Network,
+  Sparkles,
   TrendingUp,
   Workflow,
 } from "lucide-react";
@@ -140,6 +141,26 @@ const brandIcons: Record<string, () => ReactNode> = {
   Wireframing: () => <LayoutTemplate {...iconProps} className="size-4 shrink-0 text-highlight md:size-[18px]" />,
   Prototyping: () => <Layers {...iconProps} className="size-4 shrink-0 text-highlight md:size-[18px]" />,
   "Interaction Design": () => <MousePointerClick {...iconProps} className="size-4 shrink-0 text-highlight md:size-[18px]" />,
+  Zapier: () => (
+    <svg viewBox="0 0 24 24" fill="none" {...iconProps}>
+      <circle cx="12" cy="12" r="2.2" fill="#FF4A00" />
+      <path
+        d="M12 3v5M12 16v5M3 12h5M16 12h5M5.6 5.6l3.5 3.5M14.9 14.9l3.5 3.5M18.4 5.6l-3.5 3.5M9.1 14.9l-3.5 3.5"
+        stroke="#FF4A00"
+        strokeWidth="2.1"
+        strokeLinecap="round"
+      />
+    </svg>
+  ),
+  HubSpot: () => (
+    <svg viewBox="0 0 24 24" fill="none" {...iconProps}>
+      <circle cx="13.5" cy="12" r="4" stroke="#FF7A59" strokeWidth="2.2" />
+      <path d="M13.5 8V5M16.5 14.5l3 2M10.2 14.2L6.5 16.8" stroke="#FF7A59" strokeWidth="2" strokeLinecap="round" />
+      <circle cx="13.5" cy="4.2" r="1.8" fill="#FF7A59" />
+      <circle cx="19.8" cy="16.8" r="1.8" fill="#FF7A59" />
+      <circle cx="5.2" cy="17.5" r="2.3" stroke="#FF7A59" strokeWidth="1.9" />
+    </svg>
+  ),
   "BPMN 2.0": () => (
     <svg viewBox="0 0 24 24" fill="none" {...iconProps}>
       <circle cx="4.5" cy="12" r="2.2" stroke="#7FA881" strokeWidth="1.6" />
@@ -159,6 +180,7 @@ const brandIcons: Record<string, () => ReactNode> = {
   "Process Mapping": () => <GitBranch {...iconProps} className="size-4 shrink-0 text-highlight md:size-[18px]" />,
   "Workflow Design": () => <Workflow {...iconProps} className="size-4 shrink-0 text-highlight md:size-[18px]" />,
   "Requirements Documentation": () => <FileText {...iconProps} className="size-4 shrink-0 text-highlight md:size-[18px]" />,
+  "AI Model Training": () => <Sparkles {...iconProps} className="size-4 shrink-0 text-highlight md:size-[18px]" />,
   Jest: () => (
     <svg viewBox="0 0 24 24" {...iconProps}>
       <path
