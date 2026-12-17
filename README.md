@@ -63,23 +63,29 @@ The portfolio follows a sophisticated dark visual direction.
 - Workflow automation using Flowable.
 - Complaint Management System workflow development.
 
-**BM Technology** — Front-End Developer & UI/UX Designer
+**Freelance** — Full-Stack Developer & Creative Designer
+
+- Responsive websites and web applications (React, Next.js, TypeScript, Tailwind CSS).
+- UI/UX design, wireframing, and interactive prototypes.
+- Brand identity systems, visual guidelines, and marketing graphics.
+
+**BM Technology** — UI/UX Designer
 
 - Financial platform redesign.
 - ERP interface design.
 - Reusable Figma components and design systems.
-
-**RDX Company** — Front-End Developer & UI/UX Designer
-
-- Web portal modernization.
-- Responsive React development.
-- API integration and interface design.
 
 **Y-Tech** — UI/UX Designer & Graphic Designer
 
 - Marketing websites.
 - Presentation materials.
 - Digital interface design.
+
+**RDX Company** — UI/UX Designer
+
+- Web portal modernization.
+- Reusable Figma design systems.
+- Interface design and prototyping.
 
 ## 📂 Portfolio Sections
 
