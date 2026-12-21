@@ -167,6 +167,22 @@ export const uiux: Work[] = [
       { src: "/projects/zeilla/upload.png", label: "Upload Asset" },
     ],
   },
+  {
+    title: "Knudsen Consultancy",
+    category: "Leadership & Coaching Web",
+    description:
+      "A creative leadership and consultancy landing page for Tanya Knudsen featuring value proposition cards, personal bio, service offerings, client testimonials, and contact pathways.",
+    tags: ["Figma", "Web UI/UX", "Landing Page", "Consultancy"],
+    hue: 150,
+    year: "2024",
+    cover: "/projects/knudsen/cover.jpg",
+    coverAlign: "top",
+    galleryCols: 2,
+    gallery: [
+      { src: "/projects/knudsen/landing-top.jpg", label: "Hero, Bio & Services" },
+      { src: "/projects/knudsen/landing-bottom.jpg", label: "Testimonials, Clients & Contact" },
+    ],
+  },
 ];
 
 export type GraphicWork = {

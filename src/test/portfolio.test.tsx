@@ -180,6 +180,19 @@ describe("Works", () => {
     expect(screen.getAllByAltText(/zeilla — /i)).toHaveLength(5);
   });
 
+  it("renders Knudsen Consultancy cover and opens its detail modal with 2 landing sections", () => {
+    render(<Works />);
+
+    const knudsenCard = screen.getByRole("button", { name: /open knudsen consultancy/i });
+    expect(screen.getByAltText("Knudsen Consultancy")).toHaveAttribute("src", "/projects/knudsen/cover.jpg");
+
+    fireEvent.click(knudsenCard);
+
+    const dialog = screen.getByRole("dialog", { name: "Knudsen Consultancy" });
+    expect(dialog).toBeInTheDocument();
+    expect(screen.getAllByAltText(/knudsen consultancy — /i)).toHaveLength(2);
+  });
+
   it("renders all 8 graphic works and opens Hebron Coffee detail with 18 brand guidelines pages", async () => {
     render(<Works />);
 
