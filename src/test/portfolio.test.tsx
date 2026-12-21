@@ -210,28 +210,32 @@ describe("Works", () => {
     expect(screen.queryByText(/brand guidelines pages/i)).not.toBeInTheDocument();
   });
 
-  it("renders web projects with live links and only shows repository link for Jebena Buna", async () => {
+  it("renders web projects with live links and repository links where provided", async () => {
     render(<Works />);
 
     fireEvent.click(screen.getByRole("tab", { name: /website development/i }));
 
-    expect(await screen.findByText("Jebena Buna", {}, { timeout: 2000 })).toBeInTheDocument();
+    expect(await screen.findByText("Dr. Fekede Agwar Debel", {}, { timeout: 2000 })).toBeInTheDocument();
+    expect(screen.getByText("Jebena Buna")).toBeInTheDocument();
     expect(screen.getByText("Nomino")).toBeInTheDocument();
     expect(screen.getByText("Tesfa Works")).toBeInTheDocument();
 
+    expect(screen.getByAltText("Dr. Fekede Agwar Debel")).toHaveAttribute("src", "/projects/web/dr-fekede-agwar.png");
     expect(screen.getByAltText("Jebena Buna")).toHaveAttribute("src", "/projects/web/jebena-buna.png");
     expect(screen.getByAltText("Nomino")).toHaveAttribute("src", "/projects/web/nomino.png");
     expect(screen.getByAltText("Tesfa Works")).toHaveAttribute("src", "/projects/web/tesfa-works.png");
 
     const liveLinks = screen.getAllByRole("link", { name: /live demo/i });
-    expect(liveLinks).toHaveLength(3);
-    expect(liveLinks[0]).toHaveAttribute("href", "https://jebena-buna.vercel.app/");
-    expect(liveLinks[1]).toHaveAttribute("href", "https://nomino-flame.vercel.app/");
-    expect(liveLinks[2]).toHaveAttribute("href", "https://tesfa-works.vercel.app/en");
+    expect(liveLinks).toHaveLength(4);
+    expect(liveLinks[0]).toHaveAttribute("href", "https://drfekede-agwar.vercel.app/");
+    expect(liveLinks[1]).toHaveAttribute("href", "https://jebena-buna.vercel.app/");
+    expect(liveLinks[2]).toHaveAttribute("href", "https://nomino-flame.vercel.app/");
+    expect(liveLinks[3]).toHaveAttribute("href", "https://tesfa-works.vercel.app/en");
 
     const repoLinks = screen.getAllByRole("link", { name: /repository/i });
-    expect(repoLinks).toHaveLength(1);
-    expect(repoLinks[0]).toHaveAttribute("href", "https://github.com/Tsedii1275/Jebena-Buna");
+    expect(repoLinks).toHaveLength(2);
+    expect(repoLinks[0]).toHaveAttribute("href", "https://github.com/Tsedii1275/Dr.Fekede-Agwar");
+    expect(repoLinks[1]).toHaveAttribute("href", "https://github.com/Tsedii1275/Jebena-Buna");
   });
 });
 

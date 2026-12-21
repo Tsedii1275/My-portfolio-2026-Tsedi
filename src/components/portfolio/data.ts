@@ -289,6 +289,17 @@ export type WebDevWork = {
 
 export const webdev: WebDevWork[] = [
   {
+    title: "Dr. Fekede Agwar Debel",
+    type: "Portfolio Website",
+    description:
+      "Official portfolio and medical profile for Ethiopian cardiothoracic surgeon and academic physician Dr. Fekede Agwar Debel, highlighting surgical expertise, research, media, and humanitarian work.",
+    stack: ["React", "TypeScript", "TanStack Start", "Tailwind CSS", "shadcn/ui"],
+    live: "https://drfekede-agwar.vercel.app/",
+    repo: "https://github.com/Tsedii1275/Dr.Fekede-Agwar",
+    cover: "/projects/web/dr-fekede-agwar.png",
+    hue: 8,
+  },
+  {
     title: "Jebena Buna",
     type: "Responsive Website",
     description:
