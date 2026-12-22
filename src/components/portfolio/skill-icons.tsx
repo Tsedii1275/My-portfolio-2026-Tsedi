@@ -90,12 +90,39 @@ const brandIcons: Record<string, () => ReactNode> = {
       <path d="M12 7v4.5M8.8 9.2a4.6 4.6 0 1 0 6.4 0" stroke="#FFFFFF" strokeWidth="1.8" strokeLinecap="round" fill="none" />
     </svg>
   ),
+  "Node.js": () => (
+    <svg viewBox="0 0 24 24" {...iconProps}>
+      <path d="M12 2l8.5 4.9v10.2L12 22l-8.5-4.9V6.9L12 2z" fill="#5FA04E" />
+      <path d="M12 6.5l4.8 2.8v5.4L12 17.5l-4.8-2.8V9.3L12 6.5z" fill="#FFFFFF" opacity="0.22" />
+      <path d="M9.5 14.2V9.8l5 4.4V9.8" stroke="#FFFFFF" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+    </svg>
+  ),
+  "Express.js": () => (
+    <svg viewBox="0 0 24 24" fill="none" {...iconProps}>
+      <path d="M3.5 12h7.5M3.5 12c0-2.5 1.7-4.3 3.9-4.3 2.1 0 3.6 1.7 3.6 4.3m-7.5 0c0 2.6 1.6 4.3 3.9 4.3 1.4 0 2.6-.6 3.2-1.6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+      <path d="M14 8l6 8M20 8l-6 8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+    </svg>
+  ),
   "REST API Integration": () => <Network {...iconProps} className="size-4 shrink-0 text-highlight md:size-[18px]" />,
   MySQL: () => (
     <svg viewBox="0 0 24 24" fill="none" {...iconProps}>
       <ellipse cx="12" cy="6" rx="7.5" ry="2.8" stroke="#4479A1" strokeWidth="1.7" />
       <path d="M4.5 6v6c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8V6" stroke="#4479A1" strokeWidth="1.7" />
       <path d="M4.5 12v6c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8v-6" stroke="#F29111" strokeWidth="1.7" />
+    </svg>
+  ),
+  PostgreSQL: () => (
+    <svg viewBox="0 0 24 24" fill="none" {...iconProps}>
+      <path
+        d="M7 9.5C5.5 7 7 4 10 4.5c1 .2 1.7.8 2 1.4.3-.6 1-1.2 2-1.4 3-.5 4.5 2.5 3 5-.6 1-1.2 3-1.2 5.2 0 2.5-1.3 4.3-3.8 4.3-1.4 0-2-.5-2-1.3V13"
+        stroke="#336791"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <circle cx="9.8" cy="8.5" r="0.9" fill="#336791" />
+      <circle cx="14.2" cy="8.5" r="0.9" fill="#336791" />
+      <path d="M12 13.5c-1.5 0-2.8 1.2-2.8 3.2 0 1.5.7 2.8 2.8 2.8" stroke="#336791" strokeWidth="1.8" strokeLinecap="round" />
     </svg>
   ),
   Figma: () => (

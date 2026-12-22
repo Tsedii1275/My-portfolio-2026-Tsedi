@@ -358,7 +358,7 @@ export const experience = [
 
 export const skills = [
   { group: "Frontend", items: ["React.js", "JavaScript", "HTML", "CSS", "jQuery", "Tailwind CSS", "shadcn/ui"] },
-  { group: "Backend", items: ["Java", "Spring Boot", "REST API Integration", "MySQL"] },
+  { group: "Backend", items: ["Java", "Spring Boot", "Node.js", "Express.js", "REST API Integration", "MySQL", "PostgreSQL"] },
   { group: "UI/UX & Design", items: ["Figma", "Sketch", "Canva", "Framer", "InVision", "Wireframing", "Prototyping", "Interaction Design"] },
   { group: "Automation & Workflow", items: ["Zapier", "HubSpot", "BPMN 2.0", "Flowable", "Process Mapping", "Workflow Design", "Requirements Documentation"] },
   { group: "Testing & Other", items: ["AI Model Training", "Jest", "Google Analytics", "Process Improvement"] },
