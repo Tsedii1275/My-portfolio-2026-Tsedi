@@ -353,7 +353,7 @@ export const experience = [
   { company: "Freelance", period: "2023 — Present", role: "Full-Stack Developer & Creative Designer", points: ["Responsive websites and web applications using React, Next.js, TypeScript, and Tailwind CSS", "UI/UX design, wireframing, and interactive prototypes", "Workflow automation and CRM integrations using Zapier and HubSpot", "AI model training, prompt evaluation, and response quality refinement", "Brand identity systems, visual guidelines, and marketing graphics"] },
   { company: "BM Technology", period: "2024 — 2025", role: "UI/UX Designer", points: ["Financial platform redesign", "Figma component libraries and design systems", "ERP interfaces for finance, HR, inventory and project tracking"] },
   { company: "Y-Tech", period: "2023 — 2024", role: "UI/UX Designer & Graphic Designer", points: ["Marketing websites", "Presentation materials", "Digital interface design"] },
-  { company: "RDX Company", period: "Earlier", role: "UI/UX Designer", points: ["Legacy web portal modernization", "Reusable Figma design systems", "Interface design and prototyping"] },
+  { company: "RDX Company", period: "2023", role: "UI/UX Designer", points: ["Legacy web portal modernization", "Reusable Figma design systems", "Interface design and prototyping"] },
 ];
 
 export const skills = [

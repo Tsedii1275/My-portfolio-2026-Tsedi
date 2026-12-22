@@ -4,7 +4,7 @@
   "description": "Portfolio of Tseday Teka: Full-Stack Development, UI/UX Design, Graphic Design, and Process Automation.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#161a16",
+  "background_color": "#f8f7f2",
   "theme_color": "#223c23",
   "icons": [
     {

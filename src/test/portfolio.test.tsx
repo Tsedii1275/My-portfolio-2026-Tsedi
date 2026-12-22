@@ -1,7 +1,7 @@
 import { render, screen, fireEvent, cleanup, act } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-import { Companion } from "@/components/portfolio/fx";
+import { Companion, Cursor, ThemeToggle } from "@/components/portfolio/fx";
 import { skills } from "@/components/portfolio/data";
 import { SkillIcon } from "@/components/portfolio/skill-icons";
 import { About, Contact, Hero, Nav, Skills, Works } from "@/components/portfolio/sections";
@@ -85,6 +85,25 @@ describe("Companion", () => {
 
     fireEvent.mouseMove(window, { clientX: 200, clientY: 160 });
     expect(companionEl).toHaveAttribute("aria-hidden", "true");
+  });
+
+  it("renders a light cursor dot and circle classes for dark mode on desktop", () => {
+    vi.stubGlobal("matchMedia", (query: string) => ({
+      matches: query === "(pointer: fine)",
+      media: query,
+      onchange: null,
+      addListener: vi.fn(),
+      removeListener: vi.fn(),
+      addEventListener: vi.fn(),
+      removeEventListener: vi.fn(),
+      dispatchEvent: vi.fn(),
+    }));
+
+    const { container } = render(<Cursor />);
+    const dots = container.querySelectorAll("div");
+    expect(dots).toHaveLength(2);
+    expect(dots[0]).toHaveClass("dark:bg-foreground");
+    expect(dots[1]).toHaveClass("dark:border-foreground/90");
   });
 });
 
@@ -272,9 +291,39 @@ describe("Skills", () => {
   });
 });
 
+describe("ThemeToggle", () => {
+  it("defaults to light mode and toggles dark mode when clicked", () => {
+    document.documentElement.classList.remove("dark");
+    localStorage.clear();
+
+    render(<ThemeToggle />);
+
+    const toggle = screen.getByRole("button", { name: /switch to dark mode/i });
+    expect(document.documentElement.classList.contains("dark")).toBe(false);
+
+    fireEvent.click(toggle);
+    expect(document.documentElement.classList.contains("dark")).toBe(true);
+    expect(localStorage.getItem("theme")).toBe("dark");
+    expect(screen.getByRole("button", { name: /switch to light mode/i })).toBeInTheDocument();
+
+    document.documentElement.classList.remove("dark");
+    localStorage.clear();
+  });
+});
+
 describe("About", () => {
-  it("links Download CV directly to Tseday_Teka_latest_CV.pdf", () => {
+  it("renders the updated bio and links Download CV directly to Tseday_Teka_latest_CV.pdf", () => {
     render(<About />);
+
+    expect(screen.getByRole("heading", { level: 2 })).toHaveTextContent(
+      /I'm a Full-Stack Developer and UI\/UX Designer passionate about building/i,
+    );
+    expect(
+      screen.getByText(/I work with React, JavaScript, Java, Spring Boot, MySQL, and Figma/i),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/Always open to learning, collaboration, and new opportunities\./i),
+    ).toBeInTheDocument();
 
     const downloadLink = screen.getByRole("link", { name: /download cv/i });
     expect(downloadLink).toHaveAttribute("href", "/Tseday_Teka_latest_CV.pdf");

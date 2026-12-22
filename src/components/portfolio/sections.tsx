@@ -149,10 +149,22 @@ export function About() {
     <section id="about" data-section="About" className="px-5 py-28 md:px-12 md:py-40">
       <SectionLabel n="01">About</SectionLabel>
       <div className="grid gap-14 md:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
-        <Reveal>
-          <h2 className="font-display text-4xl font-bold leading-[1.05] tracking-tight md:text-6xl">
-            A Computer Science graduate who designs like an artist and <span className="font-serif font-normal italic text-highlight">builds like an engineer.</span>
+        <Reveal className="space-y-6">
+          <h2 className="font-display text-3xl font-bold leading-[1.1] tracking-tight md:text-5xl">
+            I'm a Full-Stack Developer and UI/UX Designer passionate about building{" "}
+            <span className="font-serif font-normal italic text-highlight">user-friendly, functional, and impactful digital experiences.</span>
           </h2>
+          <div className="max-w-2xl space-y-4 text-base leading-relaxed text-muted-foreground md:text-lg">
+            <p>
+              I work with React, JavaScript, Java, Spring Boot, MySQL, and Figma, combining technical skills with creative problem-solving to turn ideas into practical solutions.
+            </p>
+            <p>
+              I'm continuously learning, exploring AI development, and growing as a developer while building meaningful digital products.
+            </p>
+            <p className="pb-4 font-medium text-foreground md:pb-6">
+              Always open to learning, collaboration, and new opportunities.
+            </p>
+          </div>
         </Reveal>
         <Reveal delay={0.15} className="md:pt-4">
           <div className="group relative mb-8 aspect-[4/5] w-full max-w-xs overflow-hidden rounded-2xl border border-border bg-card" data-cursor>
@@ -171,7 +183,7 @@ export function About() {
           </div>
         </Reveal>
       </div>
-      <div className="mt-16 grid gap-10 text-muted-foreground md:grid-cols-3">
+      <div className="mt-20 grid gap-10 text-muted-foreground md:mt-24 md:grid-cols-3">
         {[
           ["Background", "I studied Computer Science at Addis Ababa University and have worked across full-stack and frontend development, UI/UX design, graphic design and process automation."],
           ["Approach", "I start with people and problems, map the process, then shape it into interfaces and code that are clear, scalable and pleasant to use."],
@@ -292,14 +304,18 @@ export function Works() {
   return (
     <section id="works" data-section="Works" className="px-5 py-28 md:px-12 md:py-40">
       <SectionLabel n="02">Selected Works</SectionLabel>
-      <div className="mb-16 flex flex-col justify-between gap-8 md:flex-row md:items-end">
+      <div className="mb-16 flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
         <h2 className="font-display text-[14vw] font-extrabold uppercase leading-[0.85] tracking-tighter text-highlight md:text-[9vw]">
           <SplitText text="Selected" /><br /><span className="font-serif font-normal normal-case italic text-highlight">works</span>
         </h2>
-        <div role="tablist" className="flex flex-wrap gap-2">
+        <div
+          role="tablist"
+          aria-label="Work categories"
+          className="flex max-w-full shrink-0 flex-nowrap items-center gap-1.5 overflow-x-auto pb-1 sm:gap-2 lg:pb-0"
+        >
           {tabs.map((t, i) => (
             <button key={t} role="tab" aria-selected={tab === i} onClick={() => setTab(i)}
-              className={`relative rounded-full border px-4 py-2 text-sm transition-colors ${tab === i ? "border-primary text-primary-foreground" : "border-border text-muted-foreground hover:text-foreground"}`}>
+              className={`relative shrink-0 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs transition-colors sm:px-4 sm:py-2 sm:text-sm ${tab === i ? "border-primary text-primary-foreground" : "border-border text-muted-foreground hover:text-foreground"}`}>
               {tab === i && <motion.span layoutId="work-tab" className="absolute inset-0 rounded-full bg-primary" />}
               <span className="relative">{t}</span>
             </button>
