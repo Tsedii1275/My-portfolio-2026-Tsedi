@@ -63,7 +63,6 @@ export function Magnetic({ children, strength = 0.35 }: { children: ReactNode; s
 
 export function Cursor() {
   const x = useMotionValue(-100), y = useMotionValue(-100);
-  const sx = useSpring(x, { stiffness: 300, damping: 28 }), sy = useSpring(y, { stiffness: 300, damping: 28 });
   const [big, setBig] = useState(false);
   const [on, setOn] = useState(false);
   useEffect(() => {
@@ -79,11 +78,12 @@ export function Cursor() {
   }, [x, y]);
   if (!on) return null;
   return (
-    <>
-      <motion.div aria-hidden style={{ x, y }} className="pointer-events-none fixed left-0 top-0 z-[100] -ml-1 -mt-1 size-2 rounded-full bg-primary dark:bg-foreground" />
-      <motion.div aria-hidden style={{ x: sx, y: sy }} animate={{ scale: big ? 2.4 : 1, opacity: big ? 0.95 : 0.7 }}
-        className="pointer-events-none fixed left-0 top-0 z-[100] -ml-5 -mt-5 size-10 rounded-full border border-primary dark:border-foreground/90 mix-blend-difference" />
-    </>
+    <motion.div
+      aria-hidden
+      style={{ x, y }}
+      animate={{ scale: big ? 1.5 : 1 }}
+      className="pointer-events-none fixed left-0 top-0 z-[100] -ml-1.5 -mt-1.5 size-3 rounded-full bg-primary dark:bg-foreground"
+    />
   );
 }
 

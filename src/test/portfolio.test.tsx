@@ -87,7 +87,7 @@ describe("Companion", () => {
     expect(companionEl).toHaveAttribute("aria-hidden", "true");
   });
 
-  it("renders a light cursor dot and circle classes for dark mode on desktop", () => {
+  it("renders only the small cursor dot (no big circle) with light dark-mode class on desktop", () => {
     vi.stubGlobal("matchMedia", (query: string) => ({
       matches: query === "(pointer: fine)",
       media: query,
@@ -101,9 +101,8 @@ describe("Companion", () => {
 
     const { container } = render(<Cursor />);
     const dots = container.querySelectorAll("div");
-    expect(dots).toHaveLength(2);
+    expect(dots).toHaveLength(1);
     expect(dots[0]).toHaveClass("dark:bg-foreground");
-    expect(dots[1]).toHaveClass("dark:border-foreground/90");
   });
 });
 
