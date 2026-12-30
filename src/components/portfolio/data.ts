@@ -309,7 +309,7 @@ export const webdev: WebDevWork[] = [
     type: "Portfolio Website",
     description:
       "Official portfolio and medical profile for Ethiopian cardiothoracic surgeon and academic physician Dr. Fekede Agwar Debel, highlighting surgical expertise, research, media, and humanitarian work.",
-    stack: ["React", "TypeScript", "TanStack Start", "Tailwind CSS", "shadcn/ui"],
+    stack: ["React", "TypeScript", "TanStack Start", "Node.js", "Tailwind CSS", "shadcn/ui"],
     live: "https://drfekede-agwar.vercel.app/",
     repo: "https://github.com/Tsedii1275/Dr.Fekede-Agwar",
     cover: "/projects/web/dr-fekede-agwar.png",
@@ -331,7 +331,7 @@ export const webdev: WebDevWork[] = [
     type: "Web Application",
     description:
       "AI-powered business and channel name generator that turns an idea description into creative brand name suggestions with instant availability checks.",
-    stack: ["Next.js", "React", "Tailwind CSS", "AI Generation"],
+    stack: ["Next.js", "React", "Node.js", "REST API", "Tailwind CSS", "AI Generation"],
     live: "https://nomino-flame.vercel.app/",
     cover: "/projects/web/nomino.png",
     hue: 210,
@@ -341,7 +341,7 @@ export const webdev: WebDevWork[] = [
     type: "Full-Stack Web Platform",
     description:
       "Ethiopian business directory and ecosystem platform connecting talent with verified companies across industries alongside job and internship opportunities.",
-    stack: ["Next.js", "React", "Tailwind CSS", "Directory Platform"],
+    stack: ["Next.js", "React", "Node.js", "Express.js", "REST API", "PostgreSQL", "Tailwind CSS"],
     live: "https://tesfa-works.vercel.app/en",
     cover: "/projects/web/tesfa-works.png",
     hue: 145,
@@ -358,7 +358,7 @@ export const experience = [
 
 export const skills = [
   { group: "Frontend", items: ["React.js", "JavaScript", "HTML", "CSS", "jQuery", "Tailwind CSS", "shadcn/ui"] },
-  { group: "Backend", items: ["Java", "Spring Boot", "Node.js", "Express.js", "REST API Integration", "MySQL", "PostgreSQL"] },
+  { group: "Backend", items: ["Java", "Spring Boot", "Node.js", "Express.js", "NestJS", "Prisma", "REST API Integration", "JWT Auth", "MySQL", "PostgreSQL", "Redis", "Docker"] },
   { group: "UI/UX & Design", items: ["Figma", "Sketch", "Canva", "Framer", "InVision", "Wireframing", "Prototyping", "Interaction Design"] },
   { group: "Automation & Workflow", items: ["Zapier", "HubSpot", "BPMN 2.0", "Flowable", "Process Mapping", "Workflow Design", "Requirements Documentation"] },
   { group: "Testing & Other", items: ["AI Model Training", "Jest", "Google Analytics", "Process Improvement"] },

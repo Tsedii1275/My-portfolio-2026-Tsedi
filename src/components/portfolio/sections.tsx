@@ -101,13 +101,11 @@ export function Hero() {
           aria-label="Full-Stack Developer Creative Designer"
           className="font-display font-extrabold uppercase leading-[0.86] tracking-tighter text-highlight"
         >
-          <motion.span style={{ x: yL }} className="block text-[9.5vw] sm:text-[7.8vw] md:text-[5vw]">
+          <motion.span style={{ x: yL }} className="flex flex-wrap items-baseline gap-x-3 text-[9.5vw] sm:text-[7.8vw] md:gap-x-5 md:text-[5vw]">
             <SplitText text="Full-Stack" delay={1.8} immediate />
-          </motion.span>
-          <motion.span style={{ x: yR }} className="mt-1 flex flex-wrap items-baseline justify-end gap-x-3 text-[9.5vw] sm:text-[7.8vw] md:mt-2 md:gap-x-5 md:text-[5vw]">
             <SplitText text="Developer" delay={1.95} immediate className="text-outline-highlight" />
           </motion.span>
-          <motion.span style={{ x: yL }} className="mt-1 flex flex-wrap items-baseline gap-x-3 text-[9vw] sm:text-[7.4vw] md:mt-2 md:gap-x-5 md:pl-[5vw] md:text-[4.8vw]">
+          <motion.span style={{ x: yR }} className="mt-1 flex flex-wrap items-baseline gap-x-3 text-[9vw] sm:text-[7.4vw] md:mt-2 md:gap-x-5 md:pl-[5vw] md:text-[4.8vw]">
             <SplitText text="Creative" delay={2.1} immediate className="text-outline-highlight" />
             <SplitText text="Designer" delay={2.2} immediate />
           </motion.span>
@@ -132,7 +130,7 @@ export function Hero() {
 
 /* ---------------- Marquee ---------------- */
 export function Marquee() {
-  const words = ["UI/UX Design", "Frontend Development", "Graphic Design", "Design Systems", "Process Automation", "Branding"];
+  const words = ["Full-Stack Development", "UI/UX Design", "Backend & APIs", "Graphic Design", "Design Systems", "Process Automation"];
   return (
     <div className="overflow-hidden border-y border-border bg-primary py-5 text-primary-foreground" aria-hidden>
       <div className="marquee flex w-max gap-10 whitespace-nowrap font-display text-3xl font-bold uppercase md:text-5xl">
@@ -146,7 +144,7 @@ export function Marquee() {
 export function About() {
   const cvHref = profile.cvUrl || `mailto:${profile.email}?subject=CV%20request`;
   return (
-    <section id="about" data-section="About" className="px-5 py-28 md:px-12 md:py-40">
+    <section id="about" data-section="About" className="px-5 pb-12 pt-24 md:px-12 md:pb-16 md:pt-32">
       <SectionLabel n="01">About</SectionLabel>
       <div className="grid gap-14 md:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
         <Reveal className="space-y-6">
@@ -289,7 +287,7 @@ export function Works() {
   const [open, setOpen] = useState<number | null>(null);
   const [openGraphic, setOpenGraphic] = useState<number | null>(null);
   const [tab, setTab] = useState(0);
-  const tabs = ["UI/UX Design", "Graphic Design", "Website Development"];
+  const tabs = ["UI/UX Design", "Website Development", "Graphic Design"];
   useEffect(() => {
     const k = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
@@ -302,7 +300,7 @@ export function Works() {
   }, []);
   const selectedGraphic: GraphicWork | null = openGraphic !== null ? (graphic[openGraphic] ?? null) : null;
   return (
-    <section id="works" data-section="Works" className="px-5 py-28 md:px-12 md:py-40">
+    <section id="works" data-section="Works" className="px-5 pb-28 pt-12 md:px-12 md:pb-36 md:pt-16">
       <SectionLabel n="02">Selected Works</SectionLabel>
       <div className="mb-16 flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
         <h2 className="font-display text-[14vw] font-extrabold uppercase leading-[0.85] tracking-tighter text-highlight md:text-[9vw]">
@@ -331,8 +329,8 @@ export function Works() {
               <div className="grid gap-12 md:grid-cols-2 md:gap-10">{uiux.map((w, i) => <UIUXCase key={i} w={w} i={i} onOpen={() => setOpen(i)} />)}</div>
             </>
           )}
-          {tab === 1 && <Graphic onOpen={(i) => setOpenGraphic(i)} />}
-          {tab === 2 && <WebDev />}
+          {tab === 1 && <WebDev />}
+          {tab === 2 && <Graphic onOpen={(i) => setOpenGraphic(i)} />}
         </motion.div>
       </AnimatePresence>
 

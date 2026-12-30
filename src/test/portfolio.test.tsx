@@ -245,6 +245,9 @@ describe("Works", () => {
   it("renders web projects with live links and repository links where provided", async () => {
     render(<Works />);
 
+    const workTabs = screen.getAllByRole("tab");
+    expect(workTabs.map((t) => t.textContent)).toEqual(["UI/UX Design", "Website Development", "Graphic Design"]);
+
     fireEvent.click(screen.getByRole("tab", { name: /website development/i }));
 
     expect(await screen.findByText("Dr. Fekede Agwar Debel", {}, { timeout: 2000 })).toBeInTheDocument();

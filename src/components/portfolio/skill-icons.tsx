@@ -103,7 +103,25 @@ const brandIcons: Record<string, () => ReactNode> = {
       <path d="M14 8l6 8M20 8l-6 8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
     </svg>
   ),
+  NestJS: () => (
+    <svg viewBox="0 0 24 24" {...iconProps}>
+      <path d="M12 2.5l8 4v6.2c0 4.6-3.4 7.7-8 8.8-4.6-1.1-8-4.2-8-8.8V6.5l8-4z" fill="#E0234E" />
+      <path d="M8.5 15.5V8.8l7 6.7V8.8" stroke="#FFFFFF" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+    </svg>
+  ),
+  Prisma: () => (
+    <svg viewBox="0 0 24 24" fill="none" {...iconProps}>
+      <path d="M12.6 3.2L4.2 17.6a1.1 1.1 0 0 0 .5 1.5l6.8 2.6a1.4 1.4 0 0 0 1.9-1.7L13.5 3.6a.6.6 0 0 0-.9-.4z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+      <path d="M12.8 4.2l6.9 12.6a1 1 0 0 1-.4 1.4l-5.8 3.2" stroke="#5A67D8" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  ),
   "REST API Integration": () => <Network {...iconProps} className="size-4 shrink-0 text-highlight md:size-[18px]" />,
+  "JWT Auth": () => (
+    <svg viewBox="0 0 24 24" fill="none" {...iconProps}>
+      <path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9" stroke="#D63AFF" strokeWidth="2.1" strokeLinecap="round" />
+      <circle cx="12" cy="12" r="2.2" fill="#00B9F1" />
+    </svg>
+  ),
   MySQL: () => (
     <svg viewBox="0 0 24 24" fill="none" {...iconProps}>
       <ellipse cx="12" cy="6" rx="7.5" ry="2.8" stroke="#4479A1" strokeWidth="1.7" />
@@ -123,6 +141,26 @@ const brandIcons: Record<string, () => ReactNode> = {
       <circle cx="9.8" cy="8.5" r="0.9" fill="#336791" />
       <circle cx="14.2" cy="8.5" r="0.9" fill="#336791" />
       <path d="M12 13.5c-1.5 0-2.8 1.2-2.8 3.2 0 1.5.7 2.8 2.8 2.8" stroke="#336791" strokeWidth="1.8" strokeLinecap="round" />
+    </svg>
+  ),
+  Redis: () => (
+    <svg viewBox="0 0 24 24" {...iconProps}>
+      <path d="M12 4l8 3.5-8 3.5-8-3.5L12 4z" fill="#DC382D" />
+      <path d="M4 12l8 3.5 8-3.5v2.6L12 18.1 4 14.6V12z" fill="#DC382D" opacity="0.85" />
+      <path d="M4 16.5l8 3.5 8-3.5v2.3L12 22.3 4 18.8v-2.3z" fill="#DC382D" opacity="0.7" />
+    </svg>
+  ),
+  Docker: () => (
+    <svg viewBox="0 0 24 24" {...iconProps}>
+      <rect x="6" y="7.5" width="2.8" height="2.6" rx="0.4" fill="#2496ED" />
+      <rect x="9.6" y="7.5" width="2.8" height="2.6" rx="0.4" fill="#2496ED" />
+      <rect x="9.6" y="4.2" width="2.8" height="2.6" rx="0.4" fill="#2496ED" />
+      <rect x="13.2" y="7.5" width="2.8" height="2.6" rx="0.4" fill="#2496ED" />
+      <rect x="2.4" y="10.8" width="2.8" height="2.6" rx="0.4" fill="#2496ED" />
+      <rect x="6" y="10.8" width="2.8" height="2.6" rx="0.4" fill="#2496ED" />
+      <rect x="9.6" y="10.8" width="2.8" height="2.6" rx="0.4" fill="#2496ED" />
+      <rect x="13.2" y="10.8" width="2.8" height="2.6" rx="0.4" fill="#2496ED" />
+      <path d="M2 14.2h17.2c1.2 0 2.3-.7 2.8-1.6-.6-.4-1.5-.5-2.2-.2-.2-.9-.9-1.5-1.6-1.8-.4.8-.4 1.8.1 2.5H2c0 3.7 3 6.2 7.5 6.2 5.4 0 9.6-2.4 11-5.1" fill="#2496ED" />
     </svg>
   ),
   Figma: () => (
